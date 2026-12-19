@@ -1,18 +1,18 @@
 [
     {
         "feature": "sepal length (cm)",
-        "importance": 0.11521628638878324
+        "importance": 0.1137350141052954
     },
     {
         "feature": "sepal width (cm)",
-        "importance": 0.016782941921949075
+        "importance": 0.013277598576410024
     },
     {
         "feature": "petal length (cm)",
-        "importance": 0.45402431276724997
+        "importance": 0.45918567881583694
     },
     {
         "feature": "petal width (cm)",
-        "importance": 0.4139764589220178
+        "importance": 0.4138017085024575
     }
 ]
